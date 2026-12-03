@@ -240,6 +240,24 @@
     "imageSource": "https://stat.ameba.jp/user_images/20200108/00/transitus412/58/42/j/o0831112014692453062.jpg"
   },
   {
+    "category": "anime",
+    "title": "あの日見た花の名前を僕達はまだ知らない。",
+    "image": "static/assets/hobbies/anohana.jpg",
+    "artAspectRatio": "835 / 1200",
+    "url": "https://www.aniplex.co.jp/lineup/anohana/",
+    "source": "アニプレックス",
+    "imageSource": "https://www.aniplex.co.jp/SYS/CONTENTS/keyvisual_anohana/w1000"
+  },
+  {
+    "category": "anime",
+    "title": "神さまのいない日曜日",
+    "image": "static/assets/hobbies/sunday-without-god-vol1.jpg",
+    "artAspectRatio": "1351 / 1920",
+    "url": "https://www.kami-nai.com/",
+    "source": "クロックワークス",
+    "imageSource": "https://klockworx.com/wp-content/uploads/2014/07/KWBA-1242R%E3%80%80%E7%A5%9E%E3%81%95%E3%81%BE%E3%81%AE%E3%81%84%E3%81%AA%E3%81%84%E6%97%A5%E6%9B%9C%E6%97%A5%E3%80%80I.jpg"
+  },
+  {
     "category": "novel",
     "title": "GOSICK",
     "image": "static/assets/hobbies/gosick.jpg",
@@ -314,6 +332,15 @@
     "url": "https://www.kadokawa.co.jp/product/201005000029/",
     "source": "KADOKAWA",
     "imageSource": "https://cdn.kdkw.jp/cover_1000/201005/201005000029.webp"
+  },
+  {
+    "category": "manga",
+    "title": "ノラガミ",
+    "image": "static/assets/hobbies/noragami-vol1.jpg",
+    "artAspectRatio": "640 / 957",
+    "url": "https://www.kodansha.co.jp/comic/products/0000043308",
+    "source": "講談社",
+    "imageSource": "https://dvs-cover.kodansha.co.jp/0000043308/NFbNWhc6O7x3rTUExQBhsgcP25vgK9wcoxOGtx1r.jpg"
   },
   {
     "category": "jpop",

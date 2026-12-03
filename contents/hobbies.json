@@ -222,6 +222,24 @@
     "imageSource": "https://sidonia-anime.jp/news/img/200703_01_1.jpg"
   },
   {
+    "category": "anime",
+    "title": "Angel Beats!",
+    "image": "static/assets/hobbies/angel-beats.jpg",
+    "artAspectRatio": "906 / 1280",
+    "url": "https://www.aniplex.co.jp/lineup/angelbeats/",
+    "source": "Sentai Filmworks / Amazon",
+    "imageSource": "https://m.media-amazon.com/images/I/71CU4HgVjUL.jpg"
+  },
+  {
+    "category": "anime",
+    "title": "魔法少女まどか☆マギカ",
+    "image": "static/assets/hobbies/madoka-magica-vol1.jpg",
+    "artAspectRatio": "831 / 1120",
+    "url": "https://www.madoka-magica.com/tv/bddvd/01.html",
+    "source": "アニプレックス / Ameba",
+    "imageSource": "https://stat.ameba.jp/user_images/20200108/00/transitus412/58/42/j/o0831112014692453062.jpg"
+  },
+  {
     "category": "novel",
     "title": "GOSICK",
     "image": "static/assets/hobbies/gosick.jpg",

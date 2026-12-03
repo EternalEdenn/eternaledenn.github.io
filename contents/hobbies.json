@@ -213,6 +213,15 @@
     "imageSource": "https://ogre.natalie.mu/media/news/comic/2014/0729/kiseiju_key_fin_0707.jpg"
   },
   {
+    "category": "anime",
+    "title": "シドニアの騎士",
+    "image": "static/assets/hobbies/sidonia-teaser.jpg",
+    "artAspectRatio": "700 / 990",
+    "url": "https://sidonia-anime.jp/",
+    "source": "映画「シドニアの騎士 あいつむぐほし」公式サイト",
+    "imageSource": "https://sidonia-anime.jp/news/img/200703_01_1.jpg"
+  },
+  {
     "category": "novel",
     "title": "GOSICK",
     "image": "static/assets/hobbies/gosick.jpg",
@@ -245,6 +254,15 @@
     "url": "https://book.douban.com/subject/4737329/",
     "source": "豆瓣读书",
     "imageSource": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV-F39Qt-3jhadOViJU0OA9c1ZS-AnKnLP9rH01CYqLg&s=10"
+  },
+  {
+    "category": "novel",
+    "title": "８６―エイティシックス―",
+    "image": "static/assets/hobbies/eighty-six-vol1.webp",
+    "artAspectRatio": "705 / 1000",
+    "url": "https://www.kadokawa.co.jp/product/321611000284/",
+    "source": "KADOKAWA",
+    "imageSource": "https://cdn.kdkw.jp/cover_1000/321611/321611000284.webp"
   },
   {
     "category": "manga",
